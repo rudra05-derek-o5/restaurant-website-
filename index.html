@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasty Bites Restaurant</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+        header {
+            background-color: rgb(255, 72, 0);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .section {
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+        img {
+            width: 100%;
+            height: auto;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            margin-top: 5px;
+            padding: 8px;
+        }
+        button {
+            background-color: rgb(255, 166, 0);
+            border: none;
+            color: white;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: rgb(255, 111, 0);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tasty Bites Restaurant</h1>
+</header>
+
+<!-- MENU SECTION -->
+<div class="section">
+    <h2>Menu</h2>
+
+    <h3>Starters</h3>
+    <img src="https://images.unsplash.com/photo-1566843971040-daf7da1f8f04" alt="Starter">
+    <p>Tomato Soup — ₹120</p>
+    <p>Garlic Bread — ₹90</p>
+
+    <h3>Main Course</h3>
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Main Course">
+    <p>Paneer Butter Masala — ₹220</p>
+    <p>Veg Biryani — ₹200</p>
+
+    <h3>Desserts</h3>
+    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87" alt="Dessert">
+    <p>Gulab Jamun — ₹80</p>
+    <p>Chocolate Brownie — ₹150</p>
+</div>
+
+<!-- RESERVATION SECTION -->
+<div class="section">
+    <h2>Online Reservation</h2>
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Your name">
+
+        <label>Phone</label>
+        <input type="tel" placeholder="Your phone number">
+
+        <label>Date</label>
+        <input type="date">
+
+        <label>Time</label>
+        <input type="time">
+
+        <label>Number of people</label>
+        <select>
+            <option>1</option>
+            <option>2</option>
+            <option>3-4</option>
+            <option>5+</option>
+        </select>
+
+        <button>Book Now</button>
+    </form>
+</div>
+
+<!-- REVIEW SECTION -->
+<div class="section">
+    <h2>Customer Reviews</h2>
+    <p><strong>Rahul Sharma:</strong> ⭐⭐⭐⭐ Very tasty food!</p>
+    <p><strong>Neha Verma:</strong> ⭐⭐⭐⭐⭐ Best restaurant experience!</p>
+</div>
+
+<footer>
+    © 2025 Tasty Bites Restaurant
+</footer>
+
+</body>
+</html>
